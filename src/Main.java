@@ -1,11 +1,20 @@
 public class Main {
     public static void main(String[] args) {
-        Bird sparrow = new Sparrow();
-        Bird cuckoo = new Cuckoo();
-        Bird parrot = new Parrot("Привет");
+        Bird[] birds = {
+                new Sparrow(),
+                new Sparrow(),
+                new Cuckoo(),
+                new Cuckoo(),
+                new Parrot("Привет"),
+                new Parrot("Java")
+        };
 
-        sparrow.sing();
-        cuckoo.sing();
-        parrot.sing();
+        makeBirdsSing(birds);
+    }
+
+    public static void makeBirdsSing(Bird[] birds) {
+        for (Bird bird : birds) {
+            bird.sing();
+        }
     }
 }
