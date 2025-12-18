@@ -1,4 +1,4 @@
-public class Rectangle {
+public class Rectangle implements HasArea {
     private Point topLeft;
     private double width;
     private double height;

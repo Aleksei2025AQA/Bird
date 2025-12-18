@@ -1,4 +1,4 @@
-public class Square {
+public class Square implements HasArea {
     private Point topLeft;
     private double side;
 
