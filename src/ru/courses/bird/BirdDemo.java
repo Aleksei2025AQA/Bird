@@ -1,7 +1,7 @@
 package ru.courses.bird;
 
-public class Main {
-    public static void main(String[] args) {
+public class BirdDemo {
+    public void demonstrate() {
         Bird sparrow = new Sparrow();
         Bird cuckoo = new Cuckoo();
         Bird parrot = new Parrot("Привет");

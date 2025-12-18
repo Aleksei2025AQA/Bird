@@ -1,7 +1,7 @@
 package ru.courses.geometry;
 
-public class Main {
 
+public class GeometryDemo {
     public static double sumAllAreas(HasArea[] shapes) {
         double total = 0;
         for (HasArea shape : shapes) {
@@ -10,7 +10,7 @@ public class Main {
         return total;
     }
 
-    public static void main(String[] args) {
+    public void demonstrate() {
         HasArea[] figures = {
                 new Circle(new Point(0, 0), 5),
                 new Circle(new Point(10, 10), 3),
