@@ -1,3 +1,5 @@
+package ru.courses.geometry;
+
 public class Square implements HasArea {
     private Point topLeft;
     private double side;

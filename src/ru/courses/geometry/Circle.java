@@ -1,4 +1,6 @@
-public class Circle implements HasArea{
+package ru.courses.geometry;
+
+public class Circle implements HasArea {
     private Point center;
     private double radius;
 

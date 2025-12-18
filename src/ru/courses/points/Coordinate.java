@@ -1,3 +1,5 @@
+package ru.courses.points;
+
 public class Coordinate extends Characteristic {
     private int x, y, z;
 

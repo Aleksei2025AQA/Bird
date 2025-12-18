@@ -1,3 +1,5 @@
+package ru.courses.bird;
+
 public class Parrot extends Bird {
     private String text;
 

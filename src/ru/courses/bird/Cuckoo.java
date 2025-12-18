@@ -1,3 +1,5 @@
+package ru.courses.bird;
+
 public class Cuckoo extends Bird {
     public void sing() {
         int count = (int)(Math.random() * 10) + 1;
