@@ -1,22 +1,14 @@
 public class Main {
-
-    public static double sumAllAreas(HasArea[] shapes) {
-        double total = 0;
-        for (HasArea shape : shapes) {
-            total += shape.getArea();
-        }
-        return total;
-    }
-
     public static void main(String[] args) {
-        HasArea[] figures = {
-                new Circle(new Point(0, 0), 5),
-                new Circle(new Point(10, 10), 3),
-                new Square(new Point(2, 2), 4),
-                new Square(new Point(20, 20), 6)
-        };
+        Point p1 = new Point(new Coordinate(3), new Color("красный"));
+        Point p2 = new Point(new Coordinate(4, 2, 5), new Time("11:00"));
+        Point p3 = new Point(new Coordinate(7, 7), new Time("15:35"), new Color("желтый"));
 
-        double totalArea = sumAllAreas(figures);
-        System.out.println("Общая площадь всех фигур: " + totalArea);
+        System.out.println("Созданы точки с разными комбинациями характеристик:");
+        System.out.println("- Точка 1: координата " + p1.getCoordinate().getX() + ", цвет " + p1.getColor().getColor());
+        System.out.println("- Точка 2: координаты (" + p2.getCoordinate().getX() + "," +
+                p2.getCoordinate().getY() + "," + p2.getCoordinate().getZ() + "), время " + p2.getTime().getTime());
+        System.out.println("- Точка 3: координаты (" + p3.getCoordinate().getX() + "," +
+                p3.getCoordinate().getY() + "), время " + p3.getTime().getTime() + ", цвет " + p3.getColor().getColor());
     }
 }
